@@ -1,0 +1,21 @@
+---
+layout: ../layouts/AboutLayout.astro
+---
+
+- [Contact the Nevill Residents Association](https://www.nevillresidentsassociation.org/contact/)
+- [Nevill Bus Timetable](https://www.nevillresidentsassociation.org/news/nevill-bus-timetable-apr-2026/)
+- [Recycling](https://www.nevillresidentsassociation.org/news/recycling-briefing-may-2026/)
+- The [Nevill trades directory](https://docs.google.com/document/d/10HRqPVnfc0BknLiakK0EvN5cxLuxYIMZOLoF5qVM9e4/edit) is a community-managed list of local tradespeople
+- [The history of the Nevill](https://leweshistory.org.uk/projects/the-lewes-street-stories-initiative/the-nevill-estate/the-early-history-of-the-nevill-estate/)
+- Join the WhatsApp Groups
+  - [Nevill Community](https://chat.whatsapp.com/Jco0r9bZRBG1gMvFUFCFlO)
+  - [Nevill Trades Directory](https://chat.whatsapp.com/KGhyMXd1TT7FyZXML68vhc)
+  - [Nevill gardening group](https://chat.whatsapp.com/FfmWvhtIxJB4iwyDfuzny6)
+  - [Nevill Stargazers](https://chat.whatsapp.com/DeuyKlbZQ0A1U7b8b5riQ3)
+  - [Nevill Riders & Bikes](https://chat.whatsapp.com/BXanpXAemOe847UMTWWj8k)
+  - [Nevill Yard Sale](https://chat.whatsapp.com/Fy8RRywDrOpJismRBVcl7F)
+  - [Nevill Snow Angels](https://chat.whatsapp.com/Hd4vyG0aethGRVNnf20ZyS)
+  - [5G mast discussion](https://chat.whatsapp.com/DekYJrVnPI04YZbqOdJelM)
+  - [Nevill Advent Calendar](https://chat.whatsapp.com/JktZKumSSuk8ct2W5edhcR)
+- Facebook groups
+  - [Nevill Community Noticeboard](https://www.facebook.com/groups/1281557478878441)

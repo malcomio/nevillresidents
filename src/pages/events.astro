@@ -1,0 +1,31 @@
+---
+import { getCollection } from "astro:content";
+
+import { SITE } from "@config";
+import Layout from "@layouts/Layout.astro";
+import Header from "@components/Header.astro";
+import Footer from "@components/Footer.astro";
+
+const events = await getCollection("events");
+---
+
+<Layout title={`Events | ${SITE.title}`}>
+  <Header />
+
+  <main id="main-content">
+    <div class="not-found-wrapper">
+      <h1>Events</h1>
+      {
+        events.map(event => (
+          <div class="committee-member">
+            <h2>{event.data.title}</h2>
+            <p>{event.data.date.toLocaleDateString()}</p>
+            {event.data.description && <p>{event.data.description}</p>}
+          </div>
+        ))
+      }
+    </div>
+  </main>
+
+  <Footer />
+</Layout>

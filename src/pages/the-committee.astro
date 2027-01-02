@@ -1,0 +1,52 @@
+---
+import { getCollection } from "astro:content";
+
+import { SITE } from "@config";
+import Layout from "@layouts/Layout.astro";
+import Header from "@components/Header.astro";
+import Footer from "@components/Footer.astro";
+
+const committee = await getCollection("committee");
+const withRole = committee.filter(member => member.data.role);
+const withoutRole = committee.filter(member => !member.data.role);
+---
+
+<Layout title={`The Committee | ${SITE.title}`}>
+  <Header />
+
+  <main id="main-content">
+    <div class="not-found-wrapper">
+      <h1 aria-label="404 Not Found">The Committee</h1>
+      <p>
+        The Nevill Residents Association is run by a committee of volunteers who
+        are elected at the Annual General Meeting. The current committee members
+        are:
+      </p>
+      {
+        withRole.map(member => (
+          <div class="committee-member">
+            <h2>{member.data.name}</h2>
+            <p>{member.data.role}</p>
+            {member.data.description && <p>{member.data.description}</p>}
+          </div>
+        ))
+      }
+
+      {
+        withoutRole.length > 0 && (
+          <div class="committee-member">
+            <h2>Committee Members</h2>
+            {withoutRole.map(member => (
+              <div class="committee-member">
+                <h3>{member.data.name}</h3>
+                {member.data.description && <p>{member.data.description}</p>}
+              </div>
+            ))}
+          </div>
+        )
+      }
+    </div>
+  </main>
+
+  <Footer />
+</Layout>

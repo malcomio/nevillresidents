@@ -23,4 +23,22 @@ const blog = defineCollection({
     }),
 });
 
-export const collections = { blog };
+const committee = defineCollection({
+  type: "content",
+  schema: z.object({
+    name: z.string(),
+    role: z.string().optional(),
+    description: z.string().optional(),
+  }),
+});
+
+const events = defineCollection({
+  type: "content",
+  schema: z.object({
+    title: z.string(),
+    date: z.date(),
+    description: z.string().optional(),
+  }),
+});
+
+export const collections = { blog, committee, events };

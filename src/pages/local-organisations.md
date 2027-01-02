@@ -1,6 +1,7 @@
 ---
 title: "Local organisations"
 date: 2023-09-10
+layout: ../layouts/AboutLayout.astro
 ---
 
 ## [Tenants of Lewes District](http://www.told.org.uk)
